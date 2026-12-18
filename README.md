@@ -52,7 +52,7 @@ El proyecto utiliza estructuras de datos desarrolladas manualmente:
 - Java.
 - Java Swing.
 - Apache NetBeans.
-- Git y GitHub.
+- GitHub.
 
 ## Organización del proyecto
 
